@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هم‌دان | یادگیری بهتر، آینده روشن‌تر</title>
+<meta name="description" content="هم‌دان؛ پلتفرم رایگان آموزش آنلاین فارسی برای دانش‌آموزان، دانشجویان و مدرسان.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 10 60 24 32 38 4 24z' fill='%23FFC400'/%3E%3Cpath d='M16 31v12c0 5 7 9 16 9s16-4 16-9V31L32 40z' fill='%23FF7A00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+:root{--bg:#fff;--fg:#000;--mute:#5c5c5c;--line:#e4e4e4;--y:#FFC400;--o:#FF7A00;--r:#E5252A;--f:'IranYekan','Aban','Vazirmatn',system-ui,sans-serif}
+:root[data-theme=dark]{--bg:#000;--fg:#fff;--mute:#a0a0a0;--line:#2a2a2a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 1.0625rem/1.9 var(--f);transition:background .25s,color .25s}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px;border-radius:4px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.35rem;text-decoration:none}
+.brand svg{width:2.4rem;height:2.4rem}
+nav{display:flex;align-items:center;gap:.5rem}
+.btn{border:0;cursor:pointer;padding:.6rem 1.3rem;border-radius:999px;font-weight:700;background:var(--fg);color:var(--bg);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.y{background:var(--y);color:#000}
+.btn.g{background:none;color:var(--fg);border:1.5px solid var(--line)}
+.ico{width:2.5rem;height:2.5rem;padding:0;display:grid;place-items:center}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:3.5rem 0 4rem}
+h1{font-size:clamp(2.4rem,6.2vw,4.4rem);line-height:1.3;font-weight:900;letter-spacing:-.01em}
+h1 span{display:block;background:linear-gradient(90deg,var(--y),var(--o),var(--r));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);max-width:30rem;margin:1.2rem 0 1.8rem}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.cap{width:100%;max-width:22rem;margin-inline:auto;display:block;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(-2deg)}}
+.search{display:flex;gap:.5rem;border:1.5px solid var(--line);border-radius:999px;padding:.35rem;max-width:34rem;margin-top:2.2rem;transition:border-color .2s}
+.search:focus-within{border-color:var(--o)}
+.search input{flex:1;border:0;background:none;padding:.4rem 1rem;min-width:0}
+.search input:focus{outline:0}
+#res{list-style:none;padding:0;margin-top:1rem;max-width:34rem}
+#res li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}
+#res small,.note{color:var(--mute);font-size:.92rem}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;font-weight:800;margin-bottom:1.5rem}
+.rows{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem}
+.rows div{padding:1rem 1rem 1rem 0;border-bottom:1px solid var(--line);padding-inline-start:1rem;border-inline-start:4px solid var(--y)}
+.rows div:nth-child(2n){border-inline-start-color:var(--o)}
+.rows div:nth-child(3n){border-inline-start-color:var(--r)}
+.rows b{display:block}
+.rows p{color:var(--mute);font-size:.97rem}
+details{border-bottom:1px solid var(--line);padding:.9rem 0}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mute);margin-top:.5rem}
+footer{padding:2.5rem 0;color:var(--mute);font-size:.92rem;border-top:1px solid var(--line)}
+dialog{border:0;border-radius:1.4rem;padding:0;width:min(26rem,92vw);background:var(--bg);color:var(--fg);box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog[open]{animation:pop .22s ease-out}
+@keyframes pop{from{transform:scale(.96);opacity:0}}
+form{padding:1.6rem;display:grid;gap:.9rem}
+.tabs{display:flex;gap:1.2rem;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:0;padding:.4rem 0 .7rem;cursor:pointer;color:var(--mute);font-weight:700;border-bottom:3px solid transparent}
+.tabs button[aria-selected=true]{color:var(--fg);border-color:var(--o)}
+label{display:grid;gap:.3rem;font-size:.95rem;font-weight:700}
+input,select{border:1.5px solid var(--line);border-radius:.8rem;padding:.65rem .9rem;background:var(--bg);width:100%}
+input:focus,select:focus{outline:0;border-color:var(--o)}
+.msg{min-height:1.5rem;font-size:.93rem;color:var(--r)}
+.msg.ok{color:#1a9b4a}
+.link{background:none;border:0;cursor:pointer;color:var(--mute);text-decoration:underline;font-size:.92rem}
+.dash{padding:4rem 0;min-height:60vh}
+.dash h1{font-size:clamp(1.8rem,4vw,2.8rem)}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:1.5rem}.cap{max-width:14rem;order:-1}.rows{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#" aria-label="هم‌دان">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 61 23 32 38 3 23z" fill="#FFC400"/><path d="M32 38 61 23v4L32 42 3 27v-4z" fill="#FF7A00"/><path d="M15 32v13c0 5 8 9 17 9s17-4 17-9V32L32 41z" fill="#E5252A"/><path d="M56 26v16" stroke="#FFC400" stroke-width="2.5" stroke-linecap="round"/><circle cx="56" cy="45" r="3" fill="#FFC400"/></svg>
+    هم‌دان
+  </a>
+  <nav>
+    <button class="btn g ico" id="theme" aria-label="تغییر حالت روشن و تاریک">◐</button>
+    <button class="btn g" id="open-in" data-guest>ورود</button>
+    <button class="btn y" id="open-up" data-guest>ساخت حساب</button>
+    <button class="btn g" id="out" hidden>خروج</button>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div>
+      <h1>یادگیری بهتر،<span>آینده روشن‌تر</span></h1>
+      <p class="lead">کلاس زنده، آزمون، جزوه و تکلیف در یک جا. برای دانش‌آموز، دانشجو و مدرس، رایگان.</p>
+      <div class="cta" data-guest>
+        <button class="btn y" id="cta-up">شروع رایگان</button>
+        <a class="btn g" href="#features" style="text-decoration:none">امکانات</a>
+      </div>
+      <form class="search" id="search" role="search" style="padding:.35rem;display:flex">
+        <input id="q" type="search" placeholder="جست‌وجوی کلاس عمومی" aria-label="جست‌وجوی کلاس">
+        <button class="btn">جست‌وجو</button>
+      </form>
+      <ul id="res" aria-live="polite"></ul>
+    </div>
+    <svg class="cap" viewBox="0 0 240 240" aria-hidden="true">
+      <ellipse cx="120" cy="214" rx="70" ry="9" fill="currentColor" opacity=".08"/>
+      <path d="M60 112v52c0 20 27 34 60 34s60-14 60-34v-52l-60 34z" fill="#E5252A"/>
+      <path d="M60 112v14l60 34 60-34v-14l-60 34z" fill="#B81A1F"/>
+      <path d="M120 30 226 88 120 146 14 88z" fill="#FFC400"/>
+      <path d="M14 88v12l106 58 106-58V88l-106 58z" fill="#FF7A00"/>
+      <path d="M120 30 226 88 120 146z" fill="#fff" opacity=".18"/>
+      <path d="M210 96v58" stroke="#FFC400" stroke-width="5" stroke-linecap="round"/>
+      <path d="M210 154l-9 24h18z" fill="#FF7A00"/>
+      <circle cx="120" cy="88" r="6" fill="#000"/>
+    </svg>
+  </div>
+
+  <section id="features">
+    <h2>هرچه برای تدریس و یادگیری لازم است</h2>
+    <div class="rows">
+      <div><b>کلاس زنده</b><p>تصویر، صدا، تخته سفید و اشتراک صفحه.</p></div>
+      <div><b>لینک و QR اختصاصی</b><p>برای هر کلاس، قابل چاپ و ارسال.</p></div>
+      <div><b>آزمون و کوئیز</b><p>تصحیح خودکار، بانک سؤال و کوئیز زنده.</p></div>
+      <div><b>جزوه و تکلیف</b><p>بارگذاری فایل، ارسال پاسخ و نمره‌دهی.</p></div>
+      <div><b>جلسات ضبط‌شده</b><p>هر کلاس را بعداً دوباره ببینید.</p></div>
+      <div><b>تقویم شمسی</b><p>همه کلاس‌ها و یادآوری‌ها در یک نگاه.</p></div>
+    </div>
+  </section>
+
+  <section id="help">
+    <h2>راهنما</h2>
+    <details><summary>چطور وارد کلاس شوم؟</summary><p>با لینک یا QR کلاس که مدرس می‌دهد، یا با جست‌وجوی کلاس‌های عمومی.</p></details>
+    <details><summary>استفاده از هم‌دان هزینه دارد؟</summary><p>نه. امکانات اصلی برای همه رایگان است.</p></details>
+    <details><summary>مدرس چطور کلاس می‌سازد؟</summary><p>با حساب مدرس، معلم یا استاد وارد شوید و از داشبورد کلاس جدید بسازید.</p></details>
+    <details><summary>به پشتیبانی نیاز دارم</summary><p>پس از ورود، از داشبورد درخواست پشتیبانی ثبت کنید.</p></details>
+  </section>
+</main>
+
+<main id="dash" class="dash" hidden>
+  <h1 id="hello"></h1>
+  <p class="lead" id="role"></p>
+  <p class="note">ساخت کلاس، آزمون و اتاق زنده در مرحله بعد به همین داشبورد اضافه می‌شود.</p>
+</main>
+
+<footer>هم‌دان · یادگیری بهتر، آینده روشن‌تر</footer>
+</div>
+
+<dialog id="dlg">
+  <form id="f" method="dialog" novalidate>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" data-m="in" aria-selected="true">ورود</button>
+      <button type="button" role="tab" data-m="up" aria-selected="false">ساخت حساب</button>
+    </div>
+    <label data-up hidden>نام و نام خانوادگی<input id="name" autocomplete="name"></label>
+    <label data-up hidden>نوع حساب
+      <select id="role-sel">
+        <option value="student">دانش‌آموز</option>
+        <option value="university_student">دانشجو</option>
+        <option value="professor">استاد دانشگاه</option>
+        <option value="teacher">معلم</option>
+        <option value="instructor">مدرس مستقل</option>
+      </select>
+    </label>
+    <label>ایمیل<input id="email" type="email" dir="ltr" autocomplete="email" required></label>
+    <label>رمز عبور<input id="pass" type="password" dir="ltr" autocomplete="current-password" minlength="8" required></label>
+    <p class="msg" id="msg" role="alert"></p>
+    <button class="btn y" id="go">ورود</button>
+    <button type="button" class="link" id="forgot">رمز عبورم را فراموش کرده‌ام</button>
+    <button type="button" class="link" id="close">بستن</button>
+  </form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+const SUPABASE_URL = "";
+const SUPABASE_KEY = "";
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const fa = s => String(s).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
+const ROLES = {student:"دانش‌آموز",university_student:"دانشجو",professor:"استاد دانشگاه",teacher:"معلم",instructor:"مدرس مستقل",admin:"مدیر سامانه"};
+const db = SUPABASE_URL && SUPABASE_KEY ? supabase.createClient(SUPABASE_URL, SUPABASE_KEY) : null;
+let mode = "in";
+
+/* theme */
+const root = document.documentElement;
+const saved = localStorage.getItem("theme");
+root.dataset.theme = saved || (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light");
+$("#theme").onclick = () => {
+  root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+  localStorage.setItem("theme", root.dataset.theme);
+};
+
+/* auth dialog */
+const dlg = $("#dlg"), msg = $("#msg");
+function setMode(m){
+  mode = m;
+  $$(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.m === m));
+  $$("[data-up]").forEach(e => e.hidden = m !== "up");
+  $("#go").textContent = m === "in" ? "ورود" : "ساخت حساب";
+  $("#pass").autocomplete = m === "in" ? "current-password" : "new-password";
+  msg.textContent = ""; msg.className = "msg";
+}
+function openAuth(m){ setMode(m); dlg.showModal(); }
+$("#open-in").onclick = () => openAuth("in");
+$("#open-up").onclick = $("#cta-up").onclick = () => openAuth("up");
+$("#close").onclick = () => dlg.close();
+$$(".tabs button").forEach(b => b.onclick = () => setMode(b.dataset.m));
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+const say = (t, ok) => { msg.textContent = t; msg.className = "msg" + (ok ? " ok" : ""); };
+const offline = () => say("اتصال به پایگاه داده هنوز برقرار نشده است.");
+const fail = e => say(/Invalid login/i.test(e.message) ? "ایمیل یا رمز عبور درست نیست."
+  : /already registered/i.test(e.message) ? "این ایمیل قبلاً ثبت شده است."
+  : /rate limit/i.test(e.message) ? "تعداد تلاش‌ها زیاد بود. کمی بعد دوباره امتحان کنید."
+  : "انجام نشد. اتصال اینترنت را بررسی و دوباره امتحان کنید.");
+
+$("#f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const email = $("#email").value.trim(), password = $("#pass").value;
+  if (!email || password.length < 8) return say("ایمیل و رمز عبور (حداقل ۸ نویسه) را کامل وارد کنید.");
+  if (!db) return offline();
+  $("#go").disabled = true;
+  try {
+    if (mode === "in") {
+      const { error } = await db.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      dlg.close();
+    } else {
+      const name = $("#name").value.trim();
+      if (!name) return say("نام خود را وارد کنید.");
+      const { data, error } = await db.auth.signUp({ email, password, options: { data: { name, role: $("#role-sel").value } } });
+      if (error) throw error;
+      if (data.session) dlg.close();
+      else say("حساب ساخته شد. برای فعال‌سازی، ایمیل خود را بررسی کنید.", true);
+    }
+  } catch (err) { fail(err); }
+  finally { $("#go").disabled = false; }
+});
+
+$("#forgot").onclick = async () => {
+  const email = $("#email").value.trim();
+  if (!email) return say("ایمیل خود را وارد کنید.");
+  if (!db) return offline();
+  const { error } = await db.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+  error ? fail(error) : say("پیوند بازیابی به ایمیل شما ارسال شد.", true);
+};
+
+/* session */
+function render(session){
+  const u = session && session.user;
+  $("#home").hidden = !!u;
+  $("#dash").hidden = !u;
+  $("#out").hidden = !u;
+  $$("[data-guest]").forEach(e => e.hidden = !!u);
+  if (u) {
+    const m = u.user_metadata || {};
+    $("#hello").textContent = "سلام، " + (m.name || "کاربر عزیز");
+    $("#role").textContent = ROLES[m.role] || "";
+  }
+}
+$("#out").onclick = () => db && db.auth.signOut();
+if (db) {
+  db.auth.getSession().then(({ data }) => render(data.session));
+  db.auth.onAuthStateChange((_, s) => render(s));
+} else render(null);
+
+/* public class search */
+$("#search").addEventListener("submit", async e => {
+  e.preventDefault();
+  const out = $("#res"), q = $("#q").value.trim();
+  out.innerHTML = "";
+  const li = t => { const x = document.createElement("li"); x.innerHTML = "<small></small>"; x.firstChild.textContent = t; out.append(x); };
+  if (!db) return li("جست‌وجو پس از اتصال پایگاه داده فعال می‌شود.");
+  let r = db.from("classes").select("id,title,subject,starts_at").eq("is_public", true).order("starts_at").limit(8);
+  if (q) r = r.ilike("title", "%" + q.replace(/[%_]/g, "") + "%");
+  const { data, error } = await r;
+  if (error) return li("جست‌وجو انجام نشد. دوباره امتحان کنید.");
+  if (!data.length) return li("کلاس عمومی‌ای پیدا نشد.");
+  data.forEach(c => {
+    const x = document.createElement("li");
+    const a = document.createElement("span"), b = document.createElement("small");
+    a.textContent = c.title;
+    b.textContent = [c.subject, c.starts_at && fa(new Date(c.starts_at).toLocaleDateString("fa-IR"))].filter(Boolean).join(" · ");
+    x.append(a, b); out.append(x);
+  });
+});
+</script>
+</body>
+</html>
