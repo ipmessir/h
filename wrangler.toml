@@ -3,4 +3,4 @@ main = "worker.js"
 compatibility_date = "2026-12-01"
 
 [vars]
-ALLOWED_ORIGIN = "*"
+ALLOWED_ORIGIN = "https://ipmessir.github.io"

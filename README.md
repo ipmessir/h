@@ -9,7 +9,7 @@
 
 ## راه‌اندازی
 1. در Supabase پروژه بسازید و `schema.sql` را در SQL Editor اجرا کنید.
-2. در `index.html` مقدار `SUPABASE_URL` و `SUPABASE_KEY` (کلید anon) را بنویسید.
+2. در `index.html` آدرس و کلید عمومی Supabase از قبل تنظیم شده است.
 3. در Supabase > Authentication > URL Configuration آدرس GitHub Pages را وارد کنید.
 4. در GitHub > Settings > Pages شاخه `main` را فعال کنید.
 5. Worker را در Cloudflare منتشر کنید (`wrangler deploy`).
